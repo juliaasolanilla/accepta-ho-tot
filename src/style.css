@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/*
+ * Accepta-ho tot — sistema visual
+ * Tailwind CSS 4 (utilitats) + CSS propi per a les peces de l'obra.
+ * --heat (0 → 1) creix amb cada acceptació: el fons passa de neutre a rosa saturat.
+ */
+@theme {
+  --color-paper: #f4f2ec;
+  --color-ink: #121212;
+  --color-mute: #57534e; /* gris del text legal: 7:1 sobre blanc */
+  --color-line: #d6d3cb;
+  --color-pink: #ff2d95;
+  --color-pink-deep: #c2006a;
+  --color-acid: #d7ff3a;
+  --color-night: #0d0d10;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, Menlo, monospace;
+  --font-display: "Archivo Black", "Inter", sans-serif;
+}
+
+@layer base {
+  :root { --heat: 0; }
+  html { color: var(--color-ink); background: var(--color-paper); }
+  body { font-family: var(--font-sans); min-height: 100dvh; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--color-pink); color: var(--color-ink); }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; box-shadow: 0 0 0 6px var(--color-acid); border-radius: 4px; }
+  a { color: inherit; }
+}
+
+/* Fons que s'escalfa: mescla de paper a rosa segons --heat */
+.stage-bg {
+  background-color: color-mix(in oklab, var(--color-paper), var(--color-pink) calc(var(--heat) * 100%));
+  transition: background-color .6s ease;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2.5 font-bold
+      transition-[transform,background-color,box-shadow] duration-150 cursor-pointer select-none;
+  }
+  .btn:active { transform: scale(.97); }
+  .btn-accept { @apply bg-ink text-white shadow-[4px_4px_0_var(--color-pink)]; }
+  .btn-accept:hover { @apply bg-pink-deep; box-shadow: 6px 6px 0 var(--color-ink); }
+  /* El botó de rebutjar: petit, gris i trist (però sempre accessible i amb contrast AA) */
+  .btn-reject {
+    @apply text-xs font-medium text-mute underline underline-offset-2 rounded px-2 py-1 min-h-8 cursor-pointer
+      bg-transparent hover:text-ink;
+  }
+  .btn-ghost { @apply border-2 border-ink bg-white/70 text-ink hover:bg-ink hover:text-white; }
+  .btn-pink { @apply bg-pink text-ink border-2 border-ink shadow-[5px_5px_0_var(--color-ink)] hover:bg-acid; }
+
+  .chip { @apply inline-flex items-center gap-1 rounded-full border border-ink/25 bg-white/80 px-3 py-1 text-xs font-mono; }
+  .kicker { @apply font-mono text-[11px] uppercase tracking-[.25em]; }
+
+  /* Finestra de consentiment */
+  .consent {
+    @apply w-[min(360px,calc(100vw-2rem))] rounded-2xl border-2 border-ink bg-white p-4 text-ink;
+    box-shadow: 8px 8px 0 rgb(18 18 18 / .9);
+  }
+  .legal { @apply text-[11px] leading-snug text-mute; }
+}
+
+/* Saturació: el disseny es trenca */
+.is-saturated .consent { box-shadow: 8px 8px 0 var(--color-pink-deep), -3px -3px 0 var(--color-acid); }
+.is-saturated .glitch { animation: glitch 1.6s steps(2) infinite; }
+@keyframes glitch {
+  0%, 100% { transform: translate(0); text-shadow: 3px 0 var(--color-acid), -3px 0 #00e5ff; }
+  25% { transform: translate(-2px, 1px); }
+  50% { transform: translate(2px, -1px); text-shadow: -3px 0 var(--color-acid), 3px 0 #00e5ff; }
+  75% { transform: translate(1px, 2px); }
+}
+
+/* Cinta de text que corre */
+.marquee { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Esquelet de la «web corporativa» falsa */
+.skeleton { @apply rounded-lg bg-ink/[.07]; }
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after {
+  content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / .55), transparent);
+  animation: shimmer 1.8s infinite;
+}
+@keyframes shimmer { to { transform: translateX(100%); } }
+
+@keyframes blink { 50% { opacity: 0; } }
+.caret::after { content: "▌"; animation: blink 1s steps(1) infinite; margin-left: 2px; }
+
+/* Moviment aturat (botó «Atura el moviment» o preferència del sistema) */
+.is-still *, .is-still *::before, .is-still *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+.is-still .marquee { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee, .glitch, .shimmer::after, .caret::after { animation: none !important; }
+}
+
+.sr-only-focusable:not(:focus) { @apply sr-only; }

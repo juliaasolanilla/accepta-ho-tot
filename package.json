@@ -1,0 +1,27 @@
+{
+  "name": "accepta-ho-tot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:firebase": "vite build && firebase deploy --only hosting,firestore:rules",
+    "build:docs": "vite build --outDir docs --emptyOutDir"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "gsap": "^3.15.1",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.3.8"
+  },
+  "description": "Accepta-ho tot: obra de net.art amb Vue 3 sobre el consentiment digital."
+}

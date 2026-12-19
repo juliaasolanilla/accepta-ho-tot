@@ -1,0 +1,51 @@
+{
+  "empresa": "OKEI·NET",
+  "eslogan": "La teva vida, sense fricció.",
+  "banners": [
+    { "id": "galetes", "titol": "Fem servir galetes 🍪", "cos": "Utilitzem galetes pròpies i de tercers per millorar la teva experiència, personalitzar continguts, mesurar l'audiència i altres finalitats que ara no venen al cas.", "accepta": "Accepta-ho tot", "rebutja": "Configurar", "socis": 12 },
+    { "id": "interes", "titol": "El teu interès legítim", "cos": "Alguns dels nostres socis tracten les teves dades basant-se en l'interès legítim. Pots oposar-t'hi des de la pàgina 7 del tauler de preferències avançades.", "accepta": "D'acord", "rebutja": "Oposar-me", "socis": 48 },
+    { "id": "ubicacio", "titol": "Permís d'ubicació", "cos": "Saber on ets ens ajuda a recomanar-te coses que hi ha a prop teu, i també a saber on ets.", "accepta": "Permetre sempre", "rebutja": "Només aquesta vegada", "socis": 31 },
+    { "id": "notificacions", "titol": "No et perdis res!", "cos": "Activa les notificacions per rebre avisos importants, avisos poc importants i avisos sobre els avisos.", "accepta": "Activar", "rebutja": "Potser més tard", "socis": 9 },
+    { "id": "newsletter", "titol": "Uneix-te a la comunitat", "cos": "Rep el nostre butlletí setmanal (diari) amb ofertes personalitzades segons el que has mirat, el que no has mirat i el que miraràs.", "accepta": "Sí, vull estar al dia", "rebutja": "No, prefereixo no saber res", "socis": 22 },
+    { "id": "termes", "titol": "Hem actualitzat els termes", "cos": "Els nostres Termes i Condicions (versió 41.2) entren en vigor ara mateix. Continuar navegant implica que els has llegit, entès i celebrat.", "accepta": "He llegit els termes", "rebutja": "Llegir-los", "socis": 64 },
+    { "id": "biometria", "titol": "Desbloqueig amb la cara", "cos": "Guardarem una representació matemàtica del teu rostre. Només la farem servir per a tu, per als nostres socis i per entrenar models.", "accepta": "Accepto el meu rostre", "rebutja": "Fer servir contrasenya", "socis": 87 },
+    { "id": "contactes", "titol": "Troba els teus amics", "cos": "Sincronitza la teva agenda per veure qui més fa servir OKEI·NET. També avisarem els que no, perquè s'hi apuntin.", "accepta": "Sincronitzar", "rebutja": "Ometre", "socis": 40 },
+    { "id": "personalitzacio", "titol": "Una experiència feta per a tu", "cos": "Analitzem el temps que passes mirant cada píxel per entendre què et fa feliç, què et fa por i què et fa comprar.", "accepta": "Personalitza'm", "rebutja": "Experiència genèrica", "socis": 120 },
+    { "id": "micro", "titol": "Accés al micròfon", "cos": "Necessitem el micròfon per a les ordres de veu. No escoltem res més. Gairebé res.", "accepta": "Permetre", "rebutja": "Bloquejar", "socis": 18 },
+    { "id": "edat", "titol": "Verificació d'edat", "cos": "Confirma que tens més de 16 anys o que ets un adult responsable que vigila un menor que ara mateix no està mirant la pantalla.", "accepta": "Ho confirmo", "rebutja": "No ho confirmo", "socis": 5 },
+    { "id": "ia", "titol": "Millora la nostra IA", "cos": "Les teves converses, fotos i dubtes existencials poden ajudar a entrenar els nostres models. Pots desactivar-ho a Configuració > Privadesa > Avançat > Altres > Més.", "accepta": "Contribuir", "rebutja": "No contribuir", "socis": 200 },
+    { "id": "publi", "titol": "Anuncis rellevants", "cos": "Mostrar-te anuncis rellevants ens permet oferir aquest servei gratuït. Tu ets el que és rellevant.", "accepta": "Mostra'm anuncis rellevants", "rebutja": "Mostra'm anuncis irrellevants", "socis": 300 },
+    { "id": "sincro", "titol": "Sincronització entre dispositius", "cos": "Connectem el teu mòbil, l'ordinador, la tele i la nevera perquè tot sàpiga el que fas a tot arreu.", "accepta": "Connectar-ho tot", "rebutja": "Només aquest", "socis": 33 },
+    { "id": "salut", "titol": "Benestar digital", "cos": "Amb les dades del teu son, els passos i el ritme cardíac et podem dir quan necessites descansar. I a qui li interessa saber-ho.", "accepta": "Cuidar-me", "rebutja": "Ja em cuido jo", "socis": 76 },
+    { "id": "historial", "titol": "Continua on ho havies deixat", "cos": "Guardem el teu historial de navegació per comoditat. La teva, i la nostra.", "accepta": "Guardar historial", "rebutja": "Mode incògnit", "socis": 57 }
+  ],
+  "inactivitat": [
+    { "titol": "Encara hi ets?", "cos": "Hem notat que no has fet res durant uns segons. Accepta per continuar sent tu.", "accepta": "Sí, sóc aquí", "rebutja": "Deixa'm pensar", "socis": 3 },
+    { "titol": "La sessió caducarà", "cos": "Per motius de seguretat, accepta de nou totes les condicions anteriors i les noves.", "accepta": "Renovar consentiment", "rebutja": "Tancar sessió", "socis": 15 },
+    { "titol": "T'hem trobat a faltar", "cos": "Mentre pensaves, 14 socis nous s'han interessat per tu.", "accepta": "Quina il·lusió", "rebutja": "Quina por", "socis": 14 },
+    { "titol": "Dubtar també és una dada", "cos": "Hem registrat la teva vacil·lació. Ens ajuda a saber quins botons funcionen millor.", "accepta": "Entesos", "rebutja": "No ho registreu", "socis": 7 }
+  ],
+  "errors": [
+    "Error 418: no hem pogut desar les teves preferències. Hem aplicat les recomanades.",
+    "Les teves preferències s'han desat correctament (a la paperera).",
+    "Aquesta opció no està disponible a la teva regió, al teu dispositiu ni en aquest moment.",
+    "Servei no disponible. Prova d'acceptar-ho tot."
+  ],
+  "rebuig": [
+    "Segur? Ho has pensat bé?",
+    "Rebutjar pot afectar la teva experiència.",
+    "Hi ha 312 socis que es posaran tristos.",
+    "Has rebutjat. Et tornem a preguntar, per si de cas."
+  ],
+  "socis": [
+    "AdNebula", "Trackwell", "Pixelmind Group", "OmniSense", "DataBrisa", "Clickòpolis", "Nimbus Analytics", "Ombra Media", "Fluxe Retail", "Persona+", "Eco Insights", "Vigia Labs", "Datum & Fills", "Bressol Cloud", "Mirador Ads", "Graella SA"
+  ],
+  "condicions": [
+    { "titol": "1. Què és aquesta obra", "text": "«Accepta-ho tot» és una obra de net.art. Simula una web plena de finestres de consentiment perquè vegis com acceptem condicions sense llegir-les. No és un servei real i no ven res." },
+    { "titol": "2. Quines dades fa servir", "text": "Mentre hi navegues, l'obra recorda quantes vegades acceptes, rebutges o tanques finestres, quant trigues a fer cada clic i el camí que fa el teu ratolí o el teu dit. També llegeix dades que qualsevol web pot veure: idioma, hora local, mida de la pantalla i tipus de dispositiu." },
+    { "titol": "3. On es guarden", "text": "Enlloc. Tot es queda a la memòria del navegador mentre la pestanya està oberta. No s'envia res a cap servidor. Si l'obra està connectada a Firebase, només s'hi suma un número anònim (quantes persones han arribat al final), sense cap altra dada." },
+    { "titol": "4. Com esborrar-les", "text": "Al retrat final hi ha el botó «Esborrar les meves dades». També n'hi ha prou de tancar o recarregar la pestanya." },
+    { "titol": "5. Com controlar l'experiència", "text": "Pots fer servir el teclat (Tab i Enter), prémer Esc per anar directament al retrat, i aturar les animacions amb el botó «Atura el moviment». Si el teu sistema demana moviment reduït, l'obra ja ho respecta." },
+    { "titol": "6. Per què ho has llegit", "text": "Gairebé ningú arriba fins aquí. Gràcies per llegir. Ara ja pots tornar i fer el que faries igualment." }
+  ]
+}
